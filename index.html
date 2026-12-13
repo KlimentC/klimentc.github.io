@@ -200,7 +200,6 @@ h3.group{font-size:1.45rem;margin:64px 0 20px}
 .row4 b{display:block;font-weight:600;line-height:1.4}
 .row4 p{color:var(--muted);font-size:.9rem;margin-top:6px}
 .also{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:24px}
-.also p{max-width:none;color:var(--muted);font-size:.95rem}
 .row4.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .also h3{font-size:1rem;color:var(--muted);font-weight:500}
 
@@ -295,7 +294,7 @@ footer p{margin:0 auto}
   </div>
 
   <div class="group-head" id="publications">
-    <h3>Publications</h3>
+    <h3>Publications and peer review</h3>
     <p>"In press" means accepted and presented, with Springer publication pending.</p>
   </div>
   <div class="topic">
@@ -321,6 +320,13 @@ footer p{margin:0 auto}
           <h5><a href="https://doi.org/10.31410/LIMEN.2024.167" target="_blank" rel="noopener">AWS-Based Chatbot and IoT Framework in Healthcare</a></h5><p><b>K. Chakarovski</b>, D. Mechkaroska, E. Domazet</p><p>LIMEN 2024 Conference Proceedings, pp. 167–176, published 2025.</p></li>
     </ul>
   </div>
+  <div class="topic">
+    <div class="topic-head"><h4>Peer review</h4><p>Assessing work submitted by other researchers.</p></div>
+    <ul class="papers">
+        <li class="paper"><span class="status ">Reviewer</span>
+          <h5><a href="https://amee.fpmi.bg/" target="_blank" rel="noopener">AMEE 2026: Applications of Mathematics in Engineering and Economics</a></h5><p>52nd international conference, Sozopol, June 2026</p></li>
+    </ul>
+  </div>
 
   <h3 class="group">Current project</h3>
   <article class="card feature" id="shorstop">
@@ -341,16 +347,12 @@ footer p{margin:0 auto}
     </div>
   </article>
 
-  <h3 class="group">Education and academic service</h3>
+  <h3 class="group">Education</h3>
   <ol class="row4 three gold">
     <li><span class="when">In progress</span><b>PhD, quantum computing</b><p>Faculty of Applied Mathematics and Informatics, TU Sofia</p></li>
     <li><span class="when">2021</span><b>MSc, Computer Science and Engineering</b><p>Technical University of Sofia</p></li>
     <li><span class="when">2019</span><b>BSc, Computer Science and Engineering</b><p>University for Information Science and Technology "St. Paul the Apostle", Ohrid</p></li>
   </ol>
-  <div class="also" id="review">
-    <h3>Peer review</h3>
-    <p>Reviewer for AMEE 2026, the 52nd <a href="https://amee.fpmi.bg/" target="_blank" rel="noopener">Applications of Mathematics in Engineering and Economics</a> conference, Sozopol</p>
-  </div>
 </section>
 
 <section id="devops">
@@ -518,7 +520,7 @@ footer p{margin:0 auto}
 </script>
 <script>
 // Put your GitHub username between the quotes to show the GitHub link.
-const GITHUB_USERNAME = "";
+const GITHUB_USERNAME = "klimentc";
 if (GITHUB_USERNAME) {
   const item = document.getElementById("github");
   item.href = "https://github.com/" + encodeURIComponent(GITHUB_USERNAME);
